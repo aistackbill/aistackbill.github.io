@@ -55,7 +55,7 @@
     </nav>
     <article class="card doc" style="margin-top:18px">
       <h1>Methodology &amp; pricing sources</h1>
-      <p class="lead">Every price on AIStackBill is a list price read from the vendor's own pricing page — never from a blog summary, an affiliate page or an AI model's memory.</p>
+      <p class="lead">Every price on AIStackBill is a list price read from the vendor's own pricing page — never from a blog summary, an affiliate page or an AI model's memory. Where an affiliate link exists on the site, it sits next to prices that were verified from the official page first, and the link is labelled.</p>
       <span class="updated">Verified Dec 17, 2026 · 2 independent verification passes</span>
 
       <h2>How a price gets onto this site</h2>
@@ -75,7 +75,7 @@
       <h3>3. Help Desk Cost Calculator</h3>
       <p>AI resolutions = conversations × AI resolution rate. <b>Zendesk</b> = agents × seat + max(0, AI resolutions − included per agent × agents) × overage ($1.50 committed / $2.00 pay-as-you-go). <b>Freshdesk</b> = agents × seat + ceil(max(0, AI resolutions − 500) ÷ 100) × $49 + optional $29 × agents Copilot. <b>Intercom</b> = agents × seat + AI resolutions × $0.99 + optional $29 × agents Copilot + $100 Pro add-on. Seats use the selected billing cycle (annual or monthly).</p>
       <h3>4. Newsletter Stack Calculator</h3>
-      <p><b>Kit and beehiiv</b> prices are read from the official subscriber slider: the calculator picks the smallest tier whose maximum subscriber count is ≥ your list size. <b>Substack</b> costs $0 to publish; paid-subscription fees per subscriber = 10% of price + 2.9% of price + $0.30 + 0.7% of price (Stripe card processing, fixed fee and Stripe Billing). Break-even paid subscribers = ceil(cheapest flat-fee platform price ÷ Substack fees per paid subscriber).</p>
+      <p><b>Kit and beehiiv</b> prices are read from the official subscriber slider: the calculator picks the smallest tier whose maximum subscriber count is ≥ your list size. <b>Substack</b> costs $0 to publish; paid-subscription fees per subscriber = 10% of price + 2.9% of price + $0.30 + 0.7% of price (Stripe card processing, fixed fee and Stripe Billing). Break-even paid subscribers = ceil(cheapest flat-fee platform price ÷ Substack fees per paid subscriber). The systeme.io box below the table uses the same formula with its $17/month Startup price ($17 ÷ $1.39 ≈ 13 paid subscribers); its figures are list prices from its official pricing page and it is not one of the calculator's selectable platforms.</p>
       <h3>5. Subscription vs API Break-Even Calculator</h3>
       <p>Cost per message = [input tokens × (1 − cache-hit rate) × input price + input tokens × cache-hit rate × cached-input price + output tokens × output price] ÷ 1,000,000. API monthly = messages × cost per message. Break-even messages = subscription price ÷ cost per message.</p>
       <h3>6. Cloud Accounting Cost Calculator</h3>
@@ -122,6 +122,7 @@
         <li><a href="https://kit.com/pricing">Kit — Pricing and plans</a> (Free up to 10,000; Creator and Pro tiers read from the official pricing slider, 1,000 → 400,000 subscribers; 17% annual saving)</li>
         <li><a href="https://www.beehiiv.com/pricing">beehiiv — Pricing</a> (Free up to 2,500; Lite and Pro tiers read from the official pricing slider, 1,000 → 250,000 subscribers; yearly saves up to 20%)</li>
         <li><a href="https://substack.com/pricing">Substack — Pricing and fees</a> (free to publish; you keep 90% of paid revenue; Stripe 2.9% + $0.30 per payment; Stripe Billing 0.7%; custom domain $50 once)</li>
+        <li><a href="https://systeme.io/pricing">systeme.io — Pricing</a> (Free $0: 2,000 contacts, 3 funnels, 1 course; Startup $17/mo: 5,000 contacts, 10 funnels, 5 courses; Webinar $47/mo: 10,000 contacts, 50 funnels, 20 courses + evergreen webinars; Unlimited $97/mo; unlimited email sends on every plan; yearly billing = 2 months free. Used for the flat-fee comparison box on the newsletter calculator, not in the calculator's own tiers.)</li>
       </ul>
       <h3>Cloud accounting</h3>
       <ul class="src-list">
@@ -172,7 +173,7 @@
       <a href="sitemap.xml">Sitemap</a>
     </div>
   </div>
-  <div class="footer-bottom">© 2026 AIStackBill · Pricing verified December 17, 2026 · USD list prices excluding taxes. Not affiliated with or endorsed by any vendor. Estimates only, not financial advice. All math stays in your browser.</div>
+  <div class="footer-bottom">© 2026 AIStackBill · Pricing verified December 17, 2026 · USD list prices excluding taxes. Not owned or endorsed by any vendor; affiliate links are labelled where they appear. Estimates only, not financial advice. All math stays in your browser.</div>
 </footer>
 
 <script src="assets/js/data.js"></script>

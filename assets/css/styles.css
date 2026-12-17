@@ -374,6 +374,9 @@ select.ctl option, select.ctl optgroup { color: var(--ink); background: var(--su
 }
 .btn-soft:hover { color: var(--ink); border-color: var(--line-strong); }
 .btn-soft:active { transform: translateY(1px); }
+a.btn-soft { text-decoration: none; }
+.btn-cta { background: var(--brand-weak); border-color: color-mix(in srgb, var(--brand) 45%, var(--line)); color: var(--brand-deep); font-size: 13.5px; padding: 10px 15px; }
+.btn-cta:hover { background: var(--brand-weak); color: var(--brand-deep); border-color: var(--brand); }
 .preset-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .result-top .btn-soft { flex: 0 0 auto; margin-top: 2px; }
 .fieldset-plain { border: 0; padding: 0; margin: 0; min-width: 0; }
