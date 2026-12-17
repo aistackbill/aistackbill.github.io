@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Methodology &amp; Pricing Sources — Verified Dec 17, 2026 | AIStackBill</title>
+<meta name="description" content="How AIStackBill verifies pricing: every number is read twice from the vendor's official pricing page, with source URLs and the verification date (December 17, 2026). Custom Quote is used wherever a vendor does not publish a price.">
+<meta name="author" content="AIStackBill">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0e16" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://aistackbill.github.io/methodology.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AIStackBill">
+<meta property="og:title" content="Methodology &amp; Pricing Sources — AIStackBill">
+<meta property="og:description" content="Official pricing URLs and the Verified Dec 17, 2026 date behind every AIStackBill calculator.">
+<meta property="og:url" content="https://aistackbill.github.io/methodology.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>try{var t=localStorage.getItem("aistack-theme");if(t)document.documentElement.setAttribute("data-theme",t);else if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1764391546108983" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-1764391546108983">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="AIStackBill home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3355f5"/><stop offset="1" stop-color="#0ea5a4"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#abg)"/><rect x="9" y="10" width="22" height="3.4" rx="1.7" fill="#fff"/><rect x="9" y="16.3" width="15" height="3.4" rx="1.7" fill="#fff" opacity=".82"/><rect x="9" y="22.6" width="22" height="3.4" rx="1.7" fill="#fff" opacity=".64"/><circle cx="30.5" cy="30" r="5.2" fill="#fff"/><path d="M28 30h5M30.5 27.5v5" stroke="#3355f5" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <span class="brand-name">AIStackBill</span>
+    </a>
+    <nav class="nav" aria-label="Calculators">
+      <a href="index.html">AI Stack</a>
+      <a href="payroll-calculator.html">Payroll &amp; HR</a>
+      <a href="helpdesk-calculator.html">Help Desk</a>
+      <a href="newsletter-calculator.html">Newsletter</a>
+      <a href="api-vs-subscription-calculator.html">API vs Sub</a>
+      <a href="accounting-calculator.html">Accounting</a>
+      <a href="seo-calculator.html">SEO</a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+      <svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.4v2.6M12 19v2.6M4.2 4.2l1.9 1.9M17.9 17.9l1.9 1.9M2.4 12h2.6M19 12h2.6M4.2 19.8l1.9-1.9M17.9 6.1l1.9-1.9"/></svg>
+      <svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8Z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap wrap-narrow">
+    <nav class="doc-nav" aria-label="Documents">
+      <a href="about.html">About</a>
+      <a href="methodology.html" aria-current="page">Methodology &amp; sources</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <article class="card doc" style="margin-top:18px">
+      <h1>Methodology &amp; pricing sources</h1>
+      <p class="lead">Every price on AIStackBill is a list price read from the vendor's own pricing page — never from a blog summary, an affiliate page or an AI model's memory.</p>
+      <span class="updated">Verified Dec 17, 2026 · 2 independent verification passes</span>
+
+      <h2>How a price gets onto this site</h2>
+      <ul>
+        <li><b>Official sources only.</b> Each number is read from the vendor's own pricing, plans or docs page. Where a vendor publishes no price (ADP RUN packages, Rippling's base fee, Zendesk Suite Enterprise + Copilot, beehiiv Enterprise, Ahrefs Enterprise, Kit above 400,000 subscribers), the calculator shows <b>Custom Quote</b> and never guesses.</li>
+        <li><b>Two passes.</b> Pass 1 records every price and source URL in <code>assets/js/data.js</code>. Pass 2 re-opens every official page and runs an automated check that each hardcoded figure still appears on the vendor's page (or, for slider-priced products like Kit and beehiiv, re-reads the official pricing slider). Both passes are logged in <code>VERIFICATION_LOG.md</code>.</li>
+        <li><b>Billing-cycle separation.</b> Monthly and annual (per-month equivalent) prices are stored separately. Annual figures are only filled in when the vendor publishes them (for example Claude Pro $17/mo annual, ChatGPT Business Standard $20/mo annual, Ahrefs Lite $107.50/mo annual).</li>
+        <li><b>No promotions.</b> Introductory discounts (QuickBooks 50% off for 3 months, FreshBooks 80% off, Xero's first-3-month price, Intercom's new-customer $19 promo, Microsoft's $18 promo) are excluded so the comparison is like-for-like.</li>
+        <li><b>USD, excluding taxes.</b> Prices are US list prices and exclude sales tax or VAT.</li>
+      </ul>
+
+      <h2>Calculator formulas</h2>
+      <h3>1. AI Stack Cost Calculator</h3>
+      <p><b>Monthly total</b> = Σ (seats × plan price) + extra API usage. <b>Annual total</b> = monthly total × 12. Annual-billing savings = Σ (seats × monthly price) × 12 − Σ (seats × annual price) × 12. The calculator also flags two tools from the same vendor (ChatGPT + ChatGPT Business, Claude + Claude Team) as possible duplicate billing, and notes overlaps such as GitHub Copilot + Grok/Cursor.</p>
+      <h3>2. Payroll &amp; HR Cost Calculator</h3>
+      <p><b>Gusto</b> = plan base + (per-person fee × W-2 employees) + eligible add-ons (Next-Day pay $15 + $3/person on Simple; Priority Support $30 + $3/person on Simple/Plus; Business Compliance $85/state on Simple/Plus). <b>Roll by ADP</b> = $59 + $7 × (W-2 employees + 1099 contractors). <b>Deel</b> = $599 × international employees (EOR) + $125 × US employees if PEO is selected + $49 × contractors + $14 × workers if ATS is selected. <b>Rippling</b> shows the published floor ($8 × employees) and flags the unpublished base fee as Custom Quote. <b>ADP RUN</b> is Custom Quote.</p>
+      <h3>3. Help Desk Cost Calculator</h3>
+      <p>AI resolutions = conversations × AI resolution rate. <b>Zendesk</b> = agents × seat + max(0, AI resolutions − included per agent × agents) × overage ($1.50 committed / $2.00 pay-as-you-go). <b>Freshdesk</b> = agents × seat + ceil(max(0, AI resolutions − 500) ÷ 100) × $49 + optional $29 × agents Copilot. <b>Intercom</b> = agents × seat + AI resolutions × $0.99 + optional $29 × agents Copilot + $100 Pro add-on. Seats use the selected billing cycle (annual or monthly).</p>
+      <h3>4. Newsletter Stack Calculator</h3>
+      <p><b>Kit and beehiiv</b> prices are read from the official subscriber slider: the calculator picks the smallest tier whose maximum subscriber count is ≥ your list size. <b>Substack</b> costs $0 to publish; paid-subscription fees per subscriber = 10% of price + 2.9% of price + $0.30 + 0.7% of price (Stripe card processing, fixed fee and Stripe Billing). Break-even paid subscribers = ceil(cheapest flat-fee platform price ÷ Substack fees per paid subscriber).</p>
+      <h3>5. Subscription vs API Break-Even Calculator</h3>
+      <p>Cost per message = [input tokens × (1 − cache-hit rate) × input price + input tokens × cache-hit rate × cached-input price + output tokens × output price] ÷ 1,000,000. API monthly = messages × cost per message. Break-even messages = subscription price ÷ cost per message.</p>
+      <h3>6. Cloud Accounting Cost Calculator</h3>
+      <p><b>QuickBooks Online</b> auto-selects the smallest plan that covers your users (Simple Start 1, Essentials 3, Plus 5, Advanced 25) and adds the chosen payroll plan ($50 + $7, $88 + $13 or $134 + $17 per employee). <b>Xero</b> = selected plan price (unlimited users, no per-user fee). <b>FreshBooks</b> = plan price + $11 × extra users beyond included seats + $20 Advanced Payments + ($40 + $6 × users) payroll if selected.</p>
+      <h3>7. SEO &amp; Marketing Stack Calculator</h3>
+      <p><b>Semrush</b> = plan price (monthly or annual) + $45 × extra users beyond 1. <b>Ahrefs</b> = plan price + extra-user price × extra users (Lite $40 × up to 2, Standard $60 × up to 5, Advanced $80 × up to 10) + selected add-ons (Brand Radar $50/$100/$250, Content Kit from $99, Report Builder $99, Project Boost $20 or $200 per project). If the seat count exceeds a plan's limit, the calculator shows the plan limit instead of guessing a price.</p>
+
+      <h2>Official sources cited (all read Dec 17, 2026)</h2>
+      <h3>AI stack · API</h3>
+      <ul class="src-list">
+        <li><a href="https://openai.com/chatgpt/pricing/">OpenAI — ChatGPT plans &amp; pricing</a> (Free, Go $8, Plus $20, Pro from $100)</li>
+        <li><a href="https://openai.com/api/pricing/">OpenAI — Business pricing</a> (Standard seat $25 monthly / $20 annual; Premium $125 / $100)</li>
+        <li><a href="https://www.anthropic.com/pricing">Anthropic — Claude plans &amp; pricing</a> (Pro $20 / $17 annual; Max $100; Ultra $200; Team standard $25 / $20, premium $125 / $100)</li>
+        <li><a href="https://one.google.com/about/plans">Google One — Google AI plans</a> (Plus 2 TB $9.99, Pro $19.99, Ultra 5x $99.99, Ultra 20x $199.99)</li>
+        <li><a href="https://one.google.com/about/google-ai-plans/">Google — Google AI plans</a> (Ultra from $99.99, monthly only)</li>
+        <li><a href="https://cursor.com/pricing">Grok — Pricing (The X Subscription)</a> (Plus $8, Premium $30, Super $100, Ultra $200; Teams $30/$100/$200 per seat)</li>
+        <li><a href="https://cursor.com/help/account-and-billing/pricing">SpaceXSI — Pricing and plans</a> (annual $80 / $300 / $1,000 / $2,000; Cursor is part of The X Subscription)</li>
+        <li><a href="https://github.com/features/copilot/plans">GitHub Copilot — Plans &amp; pricing</a> (Pro $10, Pro+ $39, Max $100; AI credits $15 / $70 / $200)</li>
+        <li><a href="https://docs.github.com/en/copilot/get-started/plans">GitHub Docs — Plans for GitHub Copilot</a> (Business $19, Enterprise $39; 1,900 / 3,900 credits; overage $0.01)</li>
+        <li><a href="https://www.microsoft.com/en-us/microsoft-365/copilot/pricing">Microsoft 365 — Copilot pricing</a> (Business Standard with Copilot $23.50; Business Premium with Copilot $32)</li>
+        <li><a href="https://www.microsoft.com/en-us/copilot/pricing/enterprise">Microsoft — Copilot enterprise pricing</a> (Microsoft 365 Copilot $30/user/month paid yearly)</li>
+        <li><a href="https://developers.openai.com/api/docs/pricing">OpenAI — API pricing</a> (GPT-6.3 Astra $8/$40; GPT-6.2 Sol $2/$10; GPT-6.1 Terra $1/$5; GPT-6 Luna $0.10/$0.50; cached input $0.40/$0.10/$0.05/$0.01)</li>
+        <li><a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic — Claude Platform pricing</a> (Fable 5.2 $8/$40; Opus 5.5 $4/$20; Sonnet 5.5 $2/$10; Haiku 5.5 $0.10/$0.50; cached hits $0.20/$0.20/$0.10/$0.01)</li>
+        <li><a href="https://ai.google.dev/gemini-api/docs/pricing">Google — Gemini Developer API pricing</a> (Gemini 4 Carbon $4/$20; Neon $3/$15; Hydrogen $1.50/$7.50; cached $0.20/$0.15/$0.075)</li>
+      </ul>
+      <h3>Payroll &amp; HR</h3>
+      <ul class="src-list">
+        <li><a href="https://gusto.com/pricing">Gusto — Pricing</a> (Simple $49 + $6/person; Plus $80 + $12; Premium $180 + $22; add-ons $15 + $3, $30 + $3, $85/state)</li>
+        <li><a href="https://www.rippling.com/pricing">Rippling — Pricing</a> (plans start at $8 per employee per month, plus a monthly base fee; base fee not published)</li>
+        <li><a href="https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx">ADP — RUN Powered by ADP</a> (pricing via "Get Pricing" — Custom Quote)</li>
+        <li><a href="https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency">ADP — Small business payroll pricing transparency</a> (RUN priced per business)</li>
+        <li><a href="https://www.rollbyadp.com/pricing">Roll by ADP — Pricing</a> ($59/mo + $7 per employee)</li>
+        <li><a href="https://www.deel.com/pricing/">Deel — Pricing</a> (Contractor from $49; PEO from $125; EOR from $599; ATS from $14/worker; Contractor of Record $325; Talent $99/hire)</li>
+      </ul>
+      <h3>Help desk</h3>
+      <ul class="src-list">
+        <li><a href="https://www.zendesk.com/pricing/">Zendesk — Pricing</a> (Support Team $19/$25; Suite Team $55/$69; Suite Professional $115/$149; 5/5/10 automated resolutions per agent; extra $1.50 committed / $2.00 PAYG; Enterprise sales-only)</li>
+        <li><a href="https://www.freshworks.com/freshdesk/pricing/">Freshdesk — Pricing &amp; plans</a> (Growth $19/$23; Pro $55/$66; Enterprise $89/$107; 500 sessions once; $49/100 sessions; Copilot $29/agent; day passes $2/$7/$12)</li>
+        <li><a href="https://www.intercom.com/pricing">Intercom — Pricing</a> (Essential $29/$39; Advanced $85/$99; Expert $132/$139; Fin $0.99/outcome; Fin Voice $1.99; Copilot $29; Pro from $100; Proactive Support Plus from $99)</li>
+        <li><a href="https://www.intercom.com/help/en/articles/8205716-seats">Intercom Help — Seats</a> (monthly seat prices $39 / $99 / $139; annual $29 / $85 / $132)</li>
+      </ul>
+      <h3>Newsletter stack</h3>
+      <ul class="src-list">
+        <li><a href="https://kit.com/pricing">Kit — Pricing and plans</a> (Free up to 10,000; Creator and Pro tiers read from the official pricing slider, 1,000 → 400,000 subscribers; 17% annual saving)</li>
+        <li><a href="https://www.beehiiv.com/pricing">beehiiv — Pricing</a> (Free up to 2,500; Lite and Pro tiers read from the official pricing slider, 1,000 → 250,000 subscribers; yearly saves up to 20%)</li>
+        <li><a href="https://substack.com/pricing">Substack — Pricing and fees</a> (free to publish; you keep 90% of paid revenue; Stripe 2.9% + $0.30 per payment; Stripe Billing 0.7%; custom domain $50 once)</li>
+      </ul>
+      <h3>Cloud accounting</h3>
+      <ul class="src-list">
+        <li><a href="https://quickbooks.intuit.com/pricing/">QuickBooks Online — Pricing</a> (Free $0; Simple Start $38; Essentials $85; Plus $140; Advanced $340; 1/3/5/25 users)</li>
+        <li><a href="https://quickbooks.intuit.com/payroll/pricing/">QuickBooks — Payroll services pricing</a> (Workforce Payroll $50 + $7/employee; Premium $88 + $13; Elite $134 + $17)</li>
+        <li><a href="https://www.xero.com/us/pricing-plans/">Xero — Pricing plans (US)</a> (Early $27; Growing $59; Established $97; no per-user license fees)</li>
+        <li><a href="https://www.freshbooks.com/pricing">FreshBooks — Pricing</a> (Lite $23; Plus $43; Premium $70; team members $11/user; Advanced Payments $20; Payroll $40 + $6/user)</li>
+      </ul>
+      <h3>SEO &amp; marketing</h3>
+      <ul class="src-list">
+        <li><a href="https://www.semrush.com/pricing/">Semrush — Plans &amp; pricing</a> (SEO $139 / $117.33 annual; Starter $199 / $165.17; Pro+ $299 / $248.17; Advanced $549 / $455.67; additional users from $45/mo; Lead Generation $90, Base Report $10, Pro Report $20)</li>
+        <li><a href="https://ahrefs.com/pricing">Ahrefs — Plans &amp; pricing</a> (Starter $29; Lite $129 / $107.50; Standard $249 / $207.50; Advanced $449 / $374.17; extra users $40/$60/$80; Brand Radar $50/$100/$250; Content Kit from $99; Report Builder $99; Project Boost $20 or $200 per project)</li>
+      </ul>
+
+      <h2>Limits of these calculators</h2>
+      <ul>
+        <li>They are budget estimates, not quotes or financial advice. Vendors apply taxes, currency conversion, promotions and negotiated enterprise terms that are not modelled here.</li>
+        <li>AI plans can change usage limits or bundled credits without changing the list price. Check your billing page for the credits actually included.</li>
+        <li>Workforce laws, state registration fees, benefits premiums, workers' compensation and 401(k) matching are not included in payroll figures.</li>
+        <li>We are independent: AIStackBill is not affiliated with, sponsored by, or endorsed by any vendor named on this site. Vendor names and plans are trademarks of their respective owners.</li>
+      </ul>
+      <p class="verify-line">See also: <a href="about.html">About AIStackBill</a> · <a href="privacy.html">Privacy notice</a> · <a href="sitemap.xml">Sitemap</a></p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#3355f5"/><rect x="9" y="10" width="22" height="3.4" rx="1.7" fill="#fff"/><rect x="9" y="16.3" width="15" height="3.4" rx="1.7" fill="#fff" opacity=".82"/><rect x="9" y="22.6" width="22" height="3.4" rx="1.7" fill="#fff" opacity=".64"/></svg><span class="brand-name">AIStackBill</span></a>
+      <p>Official vendor pricing, verified by hand. Client-side calculators that show the hidden add-ons, tier jumps and cross-stack overlap an AI assistant misses.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Calculators</h4>
+      <a href="index.html">AI Stack Cost</a>
+      <a href="payroll-calculator.html">Payroll &amp; HR</a>
+      <a href="helpdesk-calculator.html">Help Desk</a>
+      <a href="newsletter-calculator.html">Newsletter Stack</a>
+      <a href="api-vs-subscription-calculator.html">Subscription vs API</a>
+      <a href="accounting-calculator.html">Cloud Accounting</a>
+      <a href="seo-calculator.html">SEO &amp; Marketing</a>
+    </div>
+    <div class="footer-col">
+      <h4>Site</h4>
+      <a href="methodology.html">Methodology &amp; sources</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 AIStackBill · Pricing verified December 17, 2026 · USD list prices excluding taxes. Not affiliated with or endorsed by any vendor. Estimates only, not financial advice. All math stays in your browser.</div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/calc.js"></script>
+<script src="assets/js/ui.js"></script>
+</body>
+</html>
