@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ChatGPT Plus vs API Cost Break-Even Calculator — OpenAI, Claude, Gemini Token Pricing | AIStackBill</title>
+<meta name="description" content="Is a $20 AI subscription cheaper than paying per token? Enter messages per month and token size to find the exact break-even for GPT-6.3 Astra, Claude Sonnet 5.5, Gemini 4 and more. Official API prices verified Dec 17, 2026.">
+<meta name="keywords" content="chatgpt plus vs api cost, llm api pricing calculator, claude pro vs api, gemini api pricing, token cost calculator, subscription vs api break-even">
+<meta name="author" content="AIStackBill">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0e16" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://aistackbill.github.io/api-vs-subscription-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AIStackBill">
+<meta property="og:title" content="Subscription vs API Break-Even Calculator — AIStackBill">
+<meta property="og:description" content="Find the exact message volume where a flat AI subscription stops being cheaper than API tokens.">
+<meta property="og:url" content="https://aistackbill.github.io/api-vs-subscription-calculator.html">
+<meta property="og:image" content="https://aistackbill.github.io/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Subscription vs API Break-Even Calculator — AIStackBill">
+<meta name="twitter:description" content="Flat subscription vs API tokens: enter your usage and see the break-even.">
+<meta name="twitter:image" content="https://aistackbill.github.io/og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>try{var t=localStorage.getItem("aistack-theme");if(t)document.documentElement.setAttribute("data-theme",t);else if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1764391546108983" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebApplication", "name": "Subscription vs API Break-Even Calculator — AIStackBill", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (browser)", "inLanguage": "en", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Compare flat monthly AI subscriptions against pay-per-token API costs and calculate the break-even message volume." },
+    { "@type": "FAQPage", "mainEntity": [
+      { "@type": "Question", "name": "Is ChatGPT Plus cheaper than the OpenAI API?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on volume. On GPT-6.2 Sol ($2 input / $10 output per 1M tokens), a message with 1,500 input tokens and 500 output tokens costs $0.008 — so ChatGPT Plus at $20/month breaks even at about 2,500 messages per month. Above that volume the API is more expensive than Plus; below it the API is cheaper." } },
+      { "@type": "Question", "name": "How much does Claude Sonnet 5.5 cost via API?", "acceptedAnswer": { "@type": "Answer", "text": "Claude Sonnet 5.5 is $2 per 1M input tokens and $10 per 1M output tokens, with cached input hits at $0.10 per 1M tokens (5-minute writes $2.50, 1-hour writes $4). A 1,500-input / 500-output message costs about $0.008, so Claude Pro at $20/month breaks even at about 2,500 messages." } },
+      { "@type": "Question", "name": "Do prompt caching discounts really apply?", "acceptedAnswer": { "@type": "Answer", "text": "Yes for repeated context. OpenAI charges cached input at $0.10 per 1M tokens on GPT-6.2 Sol (vs $2 standard), and Anthropic charges $0.10 per 1M cached-hit tokens on Claude Sonnet 5.5 (vs $2 standard). The discount applies only to the cached share of the input, so this calculator lets you set a cache-hit percentage." } },
+      { "@type": "Question", "name": "Which is cheaper for a heavy user, Max or API?", "acceptedAnswer": { "@type": "Answer", "text": "At 2,500 messages a month with 1,500 input and 500 output tokens each, Claude Sonnet 5.5 API costs about $20. Claude Max at $100/month breaks even around 12,500 such messages — and Max also includes $100/month of API credits, so heavy users should count the bundle before switching." } },
+      { "@type": "Question", "name": "What do subscriptions include that the API does not?", "acceptedAnswer": { "@type": "Answer", "text": "Subscriptions include the chat apps, agent and coding tools (Codex, Claude Code, Copilot agents), memory, voice and app integrations, subject to usage limits. API billing is per token with no message cap, and is usually the right choice for products, automation and batch jobs." } }
+    ] }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="AIStackBill home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3355f5"/><stop offset="1" stop-color="#0ea5a4"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#abg)"/><rect x="9" y="10" width="22" height="3.4" rx="1.7" fill="#fff"/><rect x="9" y="16.3" width="15" height="3.4" rx="1.7" fill="#fff" opacity=".82"/><rect x="9" y="22.6" width="22" height="3.4" rx="1.7" fill="#fff" opacity=".64"/><circle cx="30.5" cy="30" r="5.2" fill="#fff"/><path d="M28 30h5M30.5 27.5v5" stroke="#3355f5" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <span class="brand-name">AIStackBill</span>
+    </a>
+    <nav class="nav" aria-label="Calculators">
+      <a href="index.html">AI Stack</a>
+      <a href="payroll-calculator.html">Payroll &amp; HR</a>
+      <a href="helpdesk-calculator.html">Help Desk</a>
+      <a href="newsletter-calculator.html">Newsletter</a>
+      <a href="api-vs-subscription-calculator.html" aria-current="page">API vs Sub</a>
+      <a href="accounting-calculator.html">Accounting</a>
+      <a href="seo-calculator.html">SEO</a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+      <svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.4v2.6M12 19v2.6M4.2 4.2l1.9 1.9M17.9 17.9l1.9 1.9M2.4 12h2.6M19 12h2.6M4.2 19.8l1.9-1.9M17.9 6.1l1.9-1.9"/></svg>
+      <svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8Z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="hero">
+      <span class="hero-kicker"><span class="dot"></span>Official API pricing · Verified Dec 17, 2026</span>
+      <h1 class="hero-title">Flat subscription or <em>pay-per-token</em> API? Find the break-even.</h1>
+      <p class="hero-sub">Enter how many messages you send and how big they are. We price OpenAI, Anthropic and Gemini models from their official token tables, then show the exact message volume where a $20 — or $200 — plan stops being cheaper than the API.</p>
+      <div class="hero-meta">
+        <span class="chip"><b>11</b> API models</span>
+        <span class="chip"><b>16</b> subscription plans</span>
+        <span class="chip">Prompt-caching math</span>
+        <span class="chip">Break-even chart</span>
+      </div>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement">
+      <span class="ad-label">Advertisement</span>
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1764391546108983" data-ad-slot="7328362968" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <section class="section" id="calculator" aria-labelledby="calc-title">
+      <div class="section-head">
+        <p class="section-kicker">Calculator 05 · Subscription vs API</p>
+        <h2 class="section-title" id="calc-title">Subscription vs API Break-Even Calculator</h2>
+        <p class="section-lead">Compare any flat subscription plan against any listed model. "Input tokens" should include the system prompt, conversation history and attachments sent on an average message.</p>
+      </div>
+
+      <div class="calc-grid" data-calc="api-vs-sub">
+        <div class="card">
+          <div class="card-head">
+            <h3 class="card-title">Your usage</h3>
+            <p class="card-desc">Defaults: 600 messages/month, 1,500 input + 500 output tokens each, no caching.</p>
+          </div>
+
+          <div class="field">
+            <label class="label" for="api-model">API model <span class="lab-hint">list price per 1M tokens</span></label>
+            <select class="ctl" id="api-model"></select>
+          </div>
+          <div class="field">
+            <label class="label" for="api-plan">Subscription to compare against</label>
+            <select class="ctl" id="api-plan"></select>
+          </div>
+          <div class="field">
+            <span class="label">Subscription billing</span>
+            <div class="seg" id="api-billing" role="group" aria-label="Subscription billing cycle">
+              <button type="button" class="seg-btn" data-v="monthly" aria-selected="true">Monthly</button>
+              <button type="button" class="seg-btn" data-v="annual" aria-selected="false">Annual (per-month equivalent)</button>
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="api-messages">Messages per month</label>
+            <div class="range-row">
+              <input id="api-messages-r" type="range" min="0" max="20000" step="50" value="600" aria-label="Messages per month slider">
+              <span class="num-wrap"><input class="num" id="api-messages" type="number" inputmode="numeric" min="0" max="1000000" step="50" value="600"><span class="unit">/mo</span></span>
+            </div>
+          </div>
+          <div class="field">
+            <div class="field-row">
+              <div>
+                <label class="label" for="api-in">Avg input tokens / message</label>
+                <input class="ctl" id="api-in" type="number" inputmode="numeric" min="0" max="1000000" step="100" value="1500">
+              </div>
+              <div>
+                <label class="label" for="api-out">Avg output tokens / message</label>
+                <input class="ctl" id="api-out" type="number" inputmode="numeric" min="0" max="1000000" step="100" value="500">
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="api-cache">Prompt-cache hit rate <span class="lab-hint">share of input tokens served from cache</span></label>
+            <div class="range-row">
+              <input id="api-cache-r" type="range" min="0" max="90" step="5" value="0" aria-label="Cache hit rate slider">
+              <span class="num-wrap"><input class="num" id="api-cache" type="number" inputmode="numeric" min="0" max="100" step="5" value="0"><span class="unit">%</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card result-card" aria-live="polite">
+          <div class="result-top">
+            <div>
+              <div class="result-label" id="api-verdict">Break-even verdict</div>
+              <div class="total" id="api-total">—</div>
+              <div class="total-sub" id="api-total-sub"></div>
+            </div>
+            <button class="btn-soft" id="api-copy" type="button">Copy result</button>
+          </div>
+          <div class="stat-grid">
+            <div class="stat"><div class="stat-label">API cost / month</div><div class="stat-value" id="api-stat-api">—</div></div>
+            <div class="stat"><div class="stat-label">Subscription / month</div><div class="stat-value" id="api-stat-sub">—</div></div>
+            <div class="stat"><div class="stat-label">API cost / message</div><div class="stat-value" id="api-stat-per">—</div></div>
+            <div class="stat"><div class="stat-label">Break-even messages</div><div class="stat-value" id="api-stat-be">—</div></div>
+          </div>
+          <div class="chart-wrap" id="api-chart"></div>
+          <div class="results-title mt-16">Cost at different monthly volumes</div>
+          <div id="api-table"></div>
+          <div id="api-note"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="wrong-title">
+      <div class="section-head">
+        <p class="section-kicker">The niche angle</p>
+        <h2 class="section-title" id="wrong-title">Three API break-even traps</h2>
+      </div>
+      <div class="grid-3">
+        <div class="info-card">
+          <span class="num-badge">1</span>
+          <h3>Token size decides everything</h3>
+          <p>At 1,500 input + 500 output tokens on Claude Sonnet 5.5 ($2 / $10 per 1M), one message costs $0.008 — so Claude Pro ($20) breaks even at about 2,500 messages/month. At 4,000 input + 1,000 output it breaks even at about 1,100 messages.</p>
+        </div>
+        <div class="info-card">
+          <span class="num-badge">2</span>
+          <h3>Prompt caching cuts input cost 95%</h3>
+          <p>OpenAI GPT-6.2 Sol cached input is $0.10 per 1M tokens versus $2 standard; Anthropic Claude Sonnet 5.5 cached hits are $0.10 versus $2. If 70% of your input is repeated context, the per-message cost drops by more than half.</p>
+        </div>
+        <div class="info-card">
+          <span class="num-badge">3</span>
+          <h3>Plans already bundle API credits</h3>
+          <p>Claude Max includes $100/month of API credits and Ultra $200; ChatGPT Pro bundles $100–$500 depending on tier; GitHub Copilot Pro includes $15, Pro+ $70, Max $200. Subtract bundled credits before paying for tokens separately.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="table-title">
+      <div class="section-head">
+        <p class="section-kicker">Official prices · verified Dec 17, 2026</p>
+        <h2 class="section-title" id="table-title">API token prices (USD per 1M tokens, standard tier)</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="price-table">
+          <thead><tr><th>Provider</th><th>Model</th><th class="num-cell">Input</th><th class="num-cell">Output</th><th class="num-cell">Cached input</th></tr></thead>
+          <tbody>
+            <tr><td rowspan="4"><b>OpenAI</b></td><td>GPT-6.3 Astra</td><td class="num-cell">$8.00</td><td class="num-cell">$40.00</td><td class="num-cell">$0.40</td></tr>
+            <tr><td>GPT-6.2 Sol</td><td class="num-cell">$2.00</td><td class="num-cell">$10.00</td><td class="num-cell">$0.10</td></tr>
+            <tr><td>GPT-6.1 Terra</td><td class="num-cell">$1.00</td><td class="num-cell">$5.00</td><td class="num-cell">$0.05</td></tr>
+            <tr><td>GPT-6 Luna</td><td class="num-cell">$0.10</td><td class="num-cell">$0.50</td><td class="num-cell">$0.01</td></tr>
+            <tr><td rowspan="4"><b>Anthropic</b></td><td>Claude Fable 5.2</td><td class="num-cell">$8.00</td><td class="num-cell">$40.00</td><td class="num-cell">$0.20</td></tr>
+            <tr><td>Claude Opus 5.5</td><td class="num-cell">$4.00</td><td class="num-cell">$20.00</td><td class="num-cell">$0.20</td></tr>
+            <tr><td>Claude Sonnet 5.5</td><td class="num-cell">$2.00</td><td class="num-cell">$10.00</td><td class="num-cell">$0.10</td></tr>
+            <tr><td>Claude Haiku 5.5 (≤100k prompt)</td><td class="num-cell">$0.10</td><td class="num-cell">$0.50</td><td class="num-cell">$0.01</td></tr>
+            <tr><td rowspan="3"><b>Google</b></td><td>Gemini 4 Carbon</td><td class="num-cell">$4.00</td><td class="num-cell">$20.00</td><td class="num-cell">$0.20</td></tr>
+            <tr><td>Gemini 4 Neon</td><td class="num-cell">$3.00</td><td class="num-cell">$15.00</td><td class="num-cell">$0.15</td></tr>
+            <tr><td>Gemini 4 Hydrogen</td><td class="num-cell">$1.50</td><td class="num-cell">$7.50</td><td class="num-cell">$0.075</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Standard-tier list prices per 1M tokens, excluding batch discounts (50% off on many models). Sources: <a href="https://developers.openai.com/api/docs/pricing">OpenAI API pricing</a>, <a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic Claude pricing</a>, <a href="https://ai.google.dev/gemini-api/docs/pricing">Gemini Developer API pricing</a>. Full list on the <a href="methodology.html">methodology page</a>.</p>
+    </section>
+
+    <section class="section" aria-labelledby="sub-title">
+      <div class="section-head">
+        <p class="section-kicker">Plans compared above</p>
+        <h2 class="section-title" id="sub-title">Subscription plans (per seat / month)</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="price-table">
+          <thead><tr><th>Provider</th><th>Plan</th><th class="num-cell">Monthly</th><th class="num-cell">Annual (per mo)</th><th>Bundled API credits / notes</th></tr></thead>
+          <tbody>
+            <tr><td rowspan="3"><b>OpenAI</b></td><td>ChatGPT Go</td><td class="num-cell">$8</td><td class="num-cell">$8</td><td>—</td></tr>
+            <tr><td>ChatGPT Plus</td><td class="num-cell">$20</td><td class="num-cell">$20</td><td>—</td></tr>
+            <tr><td>ChatGPT Pro (from)</td><td class="num-cell">$100</td><td class="num-cell">$100</td><td>$100–$500/mo API credits by tier</td></tr>
+            <tr><td rowspan="3"><b>Anthropic</b></td><td>Claude Pro</td><td class="num-cell">$20</td><td class="num-cell">$17</td><td>$200 billed up front annually</td></tr>
+            <tr><td>Claude Max</td><td class="num-cell">$100</td><td class="num-cell">$100</td><td>$100/mo API credits</td></tr>
+            <tr><td>Claude Ultra</td><td class="num-cell">$200</td><td class="num-cell">$200</td><td>$200/mo API credits</td></tr>
+            <tr><td rowspan="3"><b>Google</b></td><td>Google AI Pro</td><td class="num-cell">$19.99</td><td class="num-cell">$19.99</td><td>Includes 5 TB storage, Gemini 4 Neon</td></tr>
+            <tr><td>Google AI Ultra 5x</td><td class="num-cell">$99.99</td><td class="num-cell">$99.99</td><td>Monthly only; includes $40/mo Google Cloud credits</td></tr>
+            <tr><td>Google AI Ultra 20x</td><td class="num-cell">$199.99</td><td class="num-cell">$199.99</td><td>Monthly only</td></tr>
+            <tr><td rowspan="3"><b>GitHub</b></td><td>Copilot Pro</td><td class="num-cell">$10</td><td class="num-cell">$10</td><td>$15/mo AI credits</td></tr>
+            <tr><td>Copilot Pro+</td><td class="num-cell">$39</td><td class="num-cell">$39</td><td>$70/mo AI credits</td></tr>
+            <tr><td>Copilot Max</td><td class="num-cell">$100</td><td class="num-cell">$100</td><td>$200/mo AI credits</td></tr>
+            <tr><td rowspan="4"><b>xAI / Cursor</b></td><td>X Subscription Plus</td><td class="num-cell">$8</td><td class="num-cell">$6.67</td><td>$80/year</td></tr>
+            <tr><td>X Subscription Premium</td><td class="num-cell">$30</td><td class="num-cell">$25</td><td>$300/year</td></tr>
+            <tr><td>X Subscription Super</td><td class="num-cell">$100</td><td class="num-cell">$83.33</td><td>$1,000/year</td></tr>
+            <tr><td>X Subscription Ultra</td><td class="num-cell">$200</td><td class="num-cell">$166.67</td><td>$2,000/year</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Sources: <a href="https://openai.com/chatgpt/pricing/">ChatGPT pricing</a>, <a href="https://www.anthropic.com/pricing">Claude pricing</a>, <a href="https://one.google.com/about/plans">Google One AI plans</a>, <a href="https://github.com/features/copilot/plans">GitHub Copilot plans</a>, <a href="https://cursor.com/help/account-and-billing/pricing">SpaceXSI pricing help</a>. Verified December 17, 2026.</p>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="section-head"><p class="section-kicker">FAQ</p><h2 class="section-title" id="faq-title">Subscription vs API questions</h2></div>
+      <div class="faq">
+        <details open>
+          <summary>Is ChatGPT Plus cheaper than the OpenAI API?</summary>
+          <div class="faq-a">On GPT-6.2 Sol ($2 input / $10 output per 1M tokens), a 1,500-input / 500-output message costs $0.008, so ChatGPT Plus at $20/month breaks even at about 2,500 messages. Below that volume the API is cheaper; above it Plus is cheaper. Bigger prompts or a pricier model such as GPT-6.3 Astra ($8 / $40) move the break-even much lower.</div>
+        </details>
+        <details>
+          <summary>How much does Claude Sonnet 5.5 cost through the API?</summary>
+          <div class="faq-a">$2 per 1M input tokens and $10 per 1M output tokens. Cached input hits cost $0.10 per 1M tokens (5-minute cache writes $2.50, 1-hour writes $4). A 1,500-input / 500-output message is about $0.008.</div>
+        </details>
+        <details>
+          <summary>Does prompt caching really cut the bill?</summary>
+          <div class="faq-a">Yes, for repeated context. Set the cache-hit rate slider above: OpenAI and Anthropic both charge about 5% of the normal input price for cached tokens (GPT-6.2 Sol and Claude Sonnet 5.5: $0.10 vs $2 per 1M tokens). Only the cached share of input gets the discount.</div>
+        </details>
+        <details>
+          <summary>Which is cheaper for a heavy user — Max or the API?</summary>
+          <div class="faq-a">At 2,500 messages a month with 1,500 input and 500 output tokens each, Claude Sonnet 5.5 API costs about $20. Claude Max at $100/month breaks even at about 12,500 such messages — and Max also includes $100/month of API credits, which heavy users should count before switching.</div>
+        </details>
+        <details>
+          <summary>What do subscriptions include that the API does not?</summary>
+          <div class="faq-a">Chat apps, agent and coding tools (Codex, Claude Code, Copilot agents), memory, voice, deep research and app integrations, within usage limits. The API is billed per token with no message cap and is usually the right choice for products, automation and batch jobs.</div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="more-title">
+      <div class="section-head"><p class="section-kicker">More verified calculators</p><h2 class="section-title" id="more-title">Check the rest of your stack</h2></div>
+      <div class="calc-links">
+        <a class="calc-link" href="index.html">AI Stack cost <span>ChatGPT · Claude · Gemini · Copilot</span></a>
+        <a class="calc-link" href="payroll-calculator.html">Payroll &amp; HR cost <span>Gusto · Rippling · ADP · Deel</span></a>
+        <a class="calc-link" href="helpdesk-calculator.html">Help desk cost <span>Zendesk · Freshdesk · Intercom</span></a>
+        <a class="calc-link" href="newsletter-calculator.html">Newsletter stack <span>Kit · beehiiv · Substack</span></a>
+        <a class="calc-link" href="accounting-calculator.html">Cloud accounting cost <span>QuickBooks · Xero · FreshBooks</span></a>
+        <a class="calc-link" href="seo-calculator.html">SEO &amp; marketing stack <span>Semrush vs Ahrefs</span></a>
+      </div>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement">
+      <span class="ad-label">Advertisement</span>
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1764391546108983" data-ad-slot="9939223598" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#3355f5"/><rect x="9" y="10" width="22" height="3.4" rx="1.7" fill="#fff"/><rect x="9" y="16.3" width="15" height="3.4" rx="1.7" fill="#fff" opacity=".82"/><rect x="9" y="22.6" width="22" height="3.4" rx="1.7" fill="#fff" opacity=".64"/></svg><span class="brand-name">AIStackBill</span></a>
+      <p>Official vendor pricing, verified by hand. Client-side calculators that show the hidden add-ons, tier jumps and cross-stack overlap an AI assistant misses.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Calculators</h4>
+      <a href="index.html">AI Stack Cost</a>
+      <a href="payroll-calculator.html">Payroll &amp; HR</a>
+      <a href="helpdesk-calculator.html">Help Desk</a>
+      <a href="newsletter-calculator.html">Newsletter Stack</a>
+      <a href="api-vs-subscription-calculator.html">Subscription vs API</a>
+      <a href="accounting-calculator.html">Cloud Accounting</a>
+      <a href="seo-calculator.html">SEO &amp; Marketing</a>
+    </div>
+    <div class="footer-col">
+      <h4>Site</h4>
+      <a href="methodology.html">Methodology &amp; sources</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 AIStackBill · Pricing verified December 17, 2026 · USD list prices excluding taxes. Not affiliated with or endorsed by any vendor. Estimates only, not financial advice. All math stays in your browser.</div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/calc.js"></script>
+<script src="assets/js/ui.js"></script>
+</body>
+</html>
